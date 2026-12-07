@@ -1,0 +1,16 @@
+.pangan-section > .panel-body { flex: 1; min-height: 0; }
+.pangan-section .tv-pages { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+.pangan-section .tbl-wrap { min-height: 0; overflow: auto; }
+.pangan-section .tbl { height: 100%; }
+.pangan-section .tbl thead th,
+.pangan-section .tbl tfoot td { height: 30px; }
+.pangan-section .tbl tbody td { height: auto; }
+.pangan-section .tbl tfoot td { background: var(--tv-tint); }
+.stage .pangan-section.focus-active .tbl :is(th, td) { height: auto; }
+.stage .pangan-section.focus-active .tbl :is(thead th, tfoot td) { height: 40px; }
+.pangan-section.focus-active .tbl { min-width: 1150px; }
+.pangan-tv .kpi-label { letter-spacing: .045em; }
+.pangan-tv .bd-n { font-weight: 600; }
+.pangan-tv .bd-big { line-height: 1.05; }
+.pangan-section .tbl th { font-size: var(--tv-small); letter-spacing: .025em; }
+.pangan-section .tbl td { line-height: 1.2; }

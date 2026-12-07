@@ -1,0 +1,64 @@
+.pidana-layout { min-height: 0; }
+.pidana-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.pidana-cases { flex: 1; }
+.pidana-cases .tbl-wrap { overflow: auto; }
+.pidana-cases .tbl { min-width: 0; font-size: 15px; font-variant-numeric: tabular-nums; }
+.pidana-cases .tbl .pidana-upt-col { width: 12%; }
+.stage .pidana-cases .tbl thead th {
+  height: 42px;
+  padding: 6px 5px;
+  text-align: center;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  text-transform: none;
+  line-height: 1.15;
+  font-size: 12px;
+  letter-spacing: 0;
+  vertical-align: middle;
+}
+.pidana-cases .tbl .pidana-unclassified-col { width: 7.5%; }
+.stage .pidana-cases .tbl :is(th, td) {
+  text-align: center;
+  vertical-align: middle;
+}
+.pidana-cases .tbl thead .grp { background: var(--tv-line); }
+.pidana-cases .tbl tr > * + * { border-left: 1px solid var(--tv-line); }
+.pidana-cases .tbl .pidana-boundary { border-left: 2px solid #a5aec4; }
+.pidana-cases .tbl :is(tbody, tfoot) td { vertical-align: middle; }
+.pidana-cases tbody td:not(:first-child), .pidana-cases tfoot td:not(:first-child) { white-space: nowrap; }
+.pidana-cases .pidana-share { background: var(--tv-stripe); }
+.pidana-cases .pidana-share th { white-space: normal; }
+.stage .pidana-cases.focus-active .tbl :is(tbody, tfoot) :is(th, td) { height: 34px; }
+
+/* The body rows share the space between the fixed header and summary rows. */
+.pidana-cases .tv-pages {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+}
+.pidana-cases .tbl { height: 100%; }
+.stage .pidana-cases .tbl tbody td { height: auto; }
+.stage .pidana-cases.focus-active .tbl tbody td { height: auto; }
+
+.stage .pidana-category-button {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  max-width: 100%;
+  padding: 4px 6px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+.stage .pidana-category-button:is(:hover, :focus-visible) { background: var(--tv-tint); color: var(--tv-accent); }
+.pidana-more-count { color: var(--tv-accent); font-weight: 600; }
+.pidana-cases.pidana-category .tbl { min-width: 0; font-size: 19px; }
+.stage .pidana-cases.pidana-category .tbl thead th { font-size: 16px; }
+.pidana-cases.pidana-category .tbl col.pidana-upt-col { width: 23%; }
+.pidana-cases.pidana-category .tbl .pidana-unclassified-col { width: auto; }
+
+.stage .pidana-cases .tbl tr > :first-child { overflow-wrap: anywhere; }

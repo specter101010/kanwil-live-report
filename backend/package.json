@@ -1,0 +1,26 @@
+{
+  "name": "tv-admin-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/scripts/start.js",
+    "dev": "node --watch src/scripts/start.js",
+    "db:demo-pidana": "node src/scripts/demo-pidana.js",
+    "db:upgrade-tv": "node src/scripts/upgrade-tv.js",
+    "db:migrate": "node src/scripts/migrate.js",
+    "db:seed": "node src/seed/run.js",
+    "db:seed:sql": "node src/seed/generate-sql.js",
+    "db:setup": "node src/scripts/migrate.js && node src/seed/run.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "exceljs": "^4.4.0",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.0"
+  }
+}

@@ -1,0 +1,33 @@
+.pendidikan-details { flex: 1; }
+.pendidikan-lulusan { flex: 0 0 auto; }
+.pendidikan-lulusan:not(.focus-active) > .panel-body { flex: 0 0 auto; padding-bottom: 20px; }
+.pendidikan-lulusan .lulus { display: grid; gap: 8px; min-height: 0; }
+.pendidikan-lulusan .tv-pages { display: grid; gap: 7px; }
+.pendidikan-lulusan .lulus-row { min-height: 25px; grid-template-columns: minmax(0, 1fr) minmax(48px, auto) 76px; }
+.pendidikan-lulusan .foot-note { margin: 0; }
+.pendidikan-lulusan.focus-active .lulus { grid-template-rows: minmax(0, 1fr); }
+.pendidikan-lulusan.focus-active .tv-pages { grid-auto-rows: minmax(40px, auto); }
+.pendidikan-lulusan.focus-active .lulus-row {
+  grid-template-columns: minmax(0, 1fr) minmax(72px, auto) clamp(90px, 12cqi, 180px);
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--tv-line);
+  font-size: var(--tv-body);
+}
+.pendidikan-lulusan.focus-active .lulus-row > span { white-space: normal; overflow-wrap: anywhere; }
+
+.pendidikan-insights {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.stage .pendidikan-insight:not(.focus-active) {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  align-items: start;
+  gap: 10px;
+  min-height: 104px;
+  padding: 14px 42px 14px 14px;
+}
+.pendidikan-insight .ins-ico { width: 36px; height: 36px; }
+.pendidikan-insight-copy { display: grid; gap: 3px; min-width: 0; }
+.pendidikan-insight-copy .t { line-height: 1.18; }
+.pendidikan-insight.focus-active .pendidikan-insight-copy { max-width: 100%; }

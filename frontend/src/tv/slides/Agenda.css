@@ -1,0 +1,6 @@
+.agenda-layout { min-height: 0; }
+.agenda-layout .ag-row > div { min-width: 0; }
+.agenda-layout .focus-active .ag-row { align-items: start; }
+.agenda-important { display: inline-block; vertical-align: middle; margin-inline-start: 6px; padding: 3px 8px; border-radius: 6px; background: #a51d35; color: white; font-size: .75em; font-weight: 600; }
+.stage .ticker { background: #164b86; color: white; }
+.stage .ticker b { background: #103866; color: white; }
